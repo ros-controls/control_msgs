@@ -7,6 +7,7 @@ on:
       - control_msgs/doc/**
       - control_msgs/rosdoc2.yaml
       - control_msgs/package.xml
+      - .github/workflows/rosdoc2.yml
 
 concurrency:
   # cancel previous runs of the same workflow
